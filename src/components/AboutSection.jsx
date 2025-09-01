@@ -35,7 +35,7 @@ const AboutSection = () => {
                     </div>
                 </motion.div>
 
-                <SectionTitle className="mt-20">Meet Our Team</SectionTitle>
+                {/* <SectionTitle className="mt-20">Meet Our Team</SectionTitle>
                 <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8">
                     {teamMembers.map((member, index) => (
                         <motion.div
@@ -54,7 +54,7 @@ const AboutSection = () => {
                             </a>
                         </motion.div>
                     ))}
-                </div>
+                </div> */}
             </div>
         </section>
     );
