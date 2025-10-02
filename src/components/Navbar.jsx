@@ -1,7 +1,9 @@
 import React, { useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { usePages } from "./PagesContext";
-import { FaBars, FaCube, FaMoon, FaSun, FaTimes,  } from 'react-icons/fa';
+import { FaBars, FaCube, FaMoon, FaSun, FaTimes, } from 'react-icons/fa';
+import logo from "../assets/icons/logo-horizontal-transparent.png";
+
 const Navbar = ({ isMobileMenuOpen, setIsMobileMenuOpen, toggleTheme, theme }) => {
     const { pages, currentPage } = usePages();
 
@@ -9,9 +11,15 @@ const Navbar = ({ isMobileMenuOpen, setIsMobileMenuOpen, toggleTheme, theme }) =
     return (
         <nav className="fixed w-full z-50 top-0 left-0 bg-white/30 dark:bg-slate-900/30 backdrop-blur-md shadow-md transition-all duration-300">
             <div className="container mx-auto px-4 py-3 flex justify-between items-center">
-                <a href="#home" className="flex items-center space-x-2 text-gray-900 dark:text-gray-100 font-bold text-xl md:text-2xl transition-colors duration-300">
-                    <span className="text-3xl text-blue-600 dark:text-blue-400"><FaCube /></span>
-                    <span>Alphaverse Inc.</span>
+                <a
+                    href="#home"
+                    className="flex items-center space-x-2 text-gray-900 dark:text-gray-100 font-bold text-xl md:text-2xl transition-colors duration-300"
+                >
+                    <img
+                        src={logo}
+                        alt="Alphaverse Logo"
+                        className="h-10 md:h-12 w-auto object-contain"
+                    />
                 </a>
                 <div className="hidden xl:flex space-x-8 items-center">
                     {pages.map(page => (
